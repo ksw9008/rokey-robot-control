@@ -1,0 +1,19 @@
+
+
+
+  rokey_robot_control
+  0.1.0
+  ROS2 robot velocity limiter and emergency stop control package.
+  Rokey Team
+  Apache-2.0
+
+  rclpy
+  geometry_msgs
+  std_srvs
+
+  pytest
+
+  
+    ament_python
+  
+
