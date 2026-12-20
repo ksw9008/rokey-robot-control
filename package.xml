@@ -1,0 +1,17 @@
+
+
+
+  rokey_robot_control
+  0.0.1
+  Safe cmd_vel control nodes for Rokey robot project.
+  Rokey Dev
+  Apache-2.0
+
+  rclpy
+  geometry_msgs
+  std_msgs
+
+  
+    ament_python
+  
+
