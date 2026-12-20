@@ -9,12 +9,12 @@ def generate_launch_description():
     params = os.path.join(pkg_share, 'config', 'params.yaml')
 
     return LaunchDescription([
-        Node(
-            package='rokey_robot_control',
-            executable='velocity_limiter',
-            name='velocity_limiter',
-            output='screen',
-            parameters=[params],
-        ),
+         Node(
+    package='rokey_robot_control',
+    executable='emergency_stop',
+    name='emergency_stop',
+    output='screen',
+    parameters=[params],
+ ),
         # emergency_stop 노드는 Mission 4에서 추가한 뒤 여기에 등록합니다.
     ])
