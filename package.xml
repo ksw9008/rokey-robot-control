@@ -2,14 +2,26 @@
 
 
   rokey_robot_control
+<<<<<<< HEAD
   0.0.1
   Safe cmd_vel control nodes for Rokey robot project.
   Rokey Dev
+=======
+  0.1.0
+  ROS2 robot velocity limiter and emergency stop control package.
+  Rokey Team
+>>>>>>> origin/main
   Apache-2.0
 
   rclpy
   geometry_msgs
+<<<<<<< HEAD
   std_msgs
+=======
+  std_srvs
+
+  pytest
+>>>>>>> origin/main
 
   
     ament_python
