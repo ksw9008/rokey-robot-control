@@ -44,3 +44,15 @@ ros2 launch rokey_robot_control robot_control.launch.py
 
 ## 라이선스
 Apache-2.0 (학습용)
+
+## 노드 / 토픽
+
+### velocity_limiter
+- 구독: `/cmd_vel_in` (geometry_msgs/Twist)
+- 발행: `/cmd_vel` (geometry_msgs/Twist)
+- 파라미터: `max_linear`, `max_angular`
+
+### emergency_stop
+- 구독: `/emergency_stop` (std_msgs/Bool)
+- 발행: `/cmd_vel` (geometry_msgs/Twist, 0 속도)
+- 파라미터: `stop_timeout_sec`
